@@ -61,7 +61,7 @@ nav {
 .btn,
 nav a,
 button {
-  font-family: var(--police-bouton);
+  font-family: var(--police-titre);
   font-weight: 600;
   font-size: 1rem;
   letter-spacing: 0.5px;

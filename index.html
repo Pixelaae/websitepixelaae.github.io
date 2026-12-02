@@ -16,9 +16,7 @@
   <main>
     <section class="cadre">
       <h2>Our project</h2>
-      <p>
-        description projet
-      </p>
+      <p> The goal of this project is to build an OCR software program (Optical Character Recognition) that solves a word search puzzle from an image. The software will read an image given by the user, which represents a word search puzzle, and display the result after many intermediate steps. The software provides a graphical user interface allowing the user to load an image in a standard format, to visualize it, to correct some of the defects,  and finally to display the completely filled and solved grid. The resolved grid is also saved in the users directory.</p>
     </section>
 
     <section>
@@ -26,19 +24,19 @@
       <div class="grille">
         <div class="cadre">
           <h3>1. Image</h3>
-          <p>Grid description.</p>
+          <p>The image provided to the app has to contain a grid and a word list. It doesn't matter where it is, or if the image is rotated, the application will take care of that in the next step.</p>
         </div>
         <div class="cadre">
           <h3>2. Pretreatment</h3>
-          <p>treatment descrption.</p>
+          <p>This part is what will make the picture readable for the solver. The image will be automatically rotated, as well as removed from its colors and of the noises on the picture. Every pixel that is not part of the grid or the letters will be removed.</p>
         </div>
         <div class="cadre">
           <h3>3. Localisation</h3>
-          <p>loc description.</p>
+          <p>This third step will divide the picture into tiny little pictures of letters. Two files will be created: the ones for the pictures of the grid, the other for the pictures of the word list.</p>
         </div>
         <div class="cadre">
           <h3>4. Solver</h3>
-          <p>Solver descrption.</p>
+          <p>The final part is the solver. It is the algorithm that solves the grid, after the process of the neural network.</p>
         </div>
       </div>
     </section>
